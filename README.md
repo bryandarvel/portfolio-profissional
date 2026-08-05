@@ -1,4 +1,4 @@
-# Portfólio profissional — Bryan Darvel
+# Portfólio profissional - Bryan Darvel
 
 Portfólio pessoal de Bryan Darvel Cavalheiro, com foco em Dados, Inteligência Artificial e desenvolvimento de software. O projeto apresenta sua trajetória e o estudo de caso do TCC **LÉXIS**, uma plataforma web de apoio à avaliação de repertório sociocultural em redações do ENEM.
 
