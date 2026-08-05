@@ -1,0 +1,22 @@
+{
+  "name": "bryan-darvel-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "gsap": "^3.15.0",
+    "motion": "^12.42.2",
+    "three": "^0.179.1"
+  },
+  "devDependencies": {
+    "vite": "^8.0.13"
+  }
+}
